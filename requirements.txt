@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+scikit-learn==1.6.1
+librosa==0.11.0
+soundfile>=0.12
+joblib>=1.3
